@@ -1,0 +1,39 @@
+FICTIONAL TRANSCRIPT FOR DEMONSTRATION ONLY. Not a real company, person or conversation.
+
+Internal discovery call, 30 minutes
+Colette Kenney (AI Enablement Lead) and Jordan Reyes (Operations Manager)
+Company: a clean energy finance company, about 120 staff (fictional)
+
+Colette: Thanks for making time, Jordan. I'm not here to sell you a tool. I want to understand your week. What takes your team the most time?
+
+Jordan: Honestly, Fridays. Every Friday afternoon someone on my team builds the pipeline update for Monday's leadership meeting. They export deals from the CRM, copy the numbers into the slide deck, and write a few lines on what changed. It takes about three hours every week. And twice last quarter a number in the deck was wrong, which was embarrassing in front of the CEO.
+
+Colette: When was the last time that happened?
+
+Jordan: Three weeks ago. A deal was counted twice because it was in two stages in the CRM.
+
+Colette: What else?
+
+Jordan: Call notes. After every client call, the deal team is supposed to write notes into the CRM. Half the time they don't, because it takes about fifteen minutes and they're already on the next call. Across the team that's maybe twenty calls a week. Then when someone covers for a colleague, they have no history.
+
+Colette: Has anyone tried anything for that?
+
+Jordan: A couple of people paste their notes into ChatGPT on their personal accounts to clean them up. I'm not sure we're supposed to do that.
+
+Colette: Good to know. Anything else?
+
+Jordan: We hire four or five people a month right now. Every new person asks the same questions. Where's the latest policy, how do expense claims work, who approves what. I'd guess I spend an hour a week with each new hire for their first month just answering those. What I'd really love is a chatbot that knows everything about the company.
+
+Colette: If you had that, what would it let you stop doing?
+
+Jordan: Answering the same ten questions. And hunting for the latest version of a policy, because there are three copies in different folders.
+
+Colette: Last one. Is there anything that gets stuck waiting?
+
+Jordan: Compliance review. Anything that goes to investors or out as marketing has to be reviewed first, and the queue is three or four days. But that's compliance's area, and they're very careful, for good reason.
+
+Colette: That's fair. Roughly what does an hour of your team's time cost, all in?
+
+Jordan: For my operations people, I'd guess about 85 dollars an hour. The deal team is more, maybe 120. We don't bill clients by the hour, so there's no billing rate.
+
+Colette: That helps. Thanks, Jordan. I'll come back with the two or three things worth fixing first.
